@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PerezCarlos_T05_17 {
+public class Perezcarlos_T05_17 {
     public static void main (String[] args) {
         // Variable para Scanner
         Scanner input = new Scanner(System.in);
