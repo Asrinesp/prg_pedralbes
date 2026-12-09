@@ -6,6 +6,7 @@ public class PerezCarlos_T06_09 {
 
         matrix = new int[ROW][COLUMNS];
 
+        // Inicializar todos los elementos en 0
         for (int i = 0; i < ROW; i++)
             for (int j = 0; j < COLUMNS; j++)
                 matrix[i][j] = 0;
