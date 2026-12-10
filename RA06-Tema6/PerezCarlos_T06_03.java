@@ -1,7 +1,7 @@
 public class PerezCarlos_T06_03 {
     public static void main(String[] args){
-        final int ROW = 5;
-        final int COLUMNS = 5;
+        final int ROW = 7;
+        final int COLUMNS = 24;
         int[][] matrix;
 
         matrix = new int[ROW][COLUMNS];
