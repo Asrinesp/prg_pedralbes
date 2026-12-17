@@ -1,22 +1,25 @@
+import java.util.Random;
+
 public class PerezCarlos_T06_06 {
     public static void main(String[] args){
-        final int ROW = 5;
-        final int COLUMNS = 5;
-        int[][] matrix;
+        final int ROW = 8;
+        final int COLUMNS = 10;
+        char[][] matrix;
 
-        matrix = new int[ROW][COLUMNS];
+        matrix = new char[ROW][COLUMNS];
+        
+        double[] resultados;
 
-        // Inicializar todos los elementos en 0
-        for (int i = 0; i < ROW; i++)
-            for (int j = 0; j < COLUMNS; j++)
-                matrix[i][j] = 0;
+        char[] soluciones = {'A', 'B', 'C', 'D', 'A', 'C', 'B', 'D', 'A', 'C'};
+        resultados = new double[ROW];
 
-        System.out.println("Matrix en 0:");
         for (int i = 0; i < ROW; i++) {
+
+            System.out.printf("Alumno %d:", i + 1);
+
             for (int j = 0; j < COLUMNS; j++) {
-                System.out.printf("%4d", matrix[i][j]);
+
             }
-            System.out.println();
         }
 
         
